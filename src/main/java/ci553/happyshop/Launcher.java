@@ -8,9 +8,8 @@ import javafx.application.Application;
  * It calls the launch() method of the Main class to start the JavaFX application.
  * This class is intentionally kept simple to isolate the bootstrapping logic.
  *
- * Modified by Kai - University of Brighton
- *
- * @author Shine Shan University of Brighton
+ * @see Main
+ * @author Kai Leopold // Original by Shine Shan
  * @version 1.0
  */
 
