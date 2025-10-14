@@ -1,0 +1,13 @@
+Order ID: 1 
+State: Collected
+OrderedDateTime: 2025-10-14 10:57:31 
+ProgressingDateTime: 2025-10-14 10:57:38
+CollectedDateTime: 2025-10-14 10:57:45
+Items:
+ 0002    DAB Radio          ( 1) £  29.99
+ 0002    DAB Radio          ( 1) £  29.99
+ 0002    DAB Radio          ( 1) £  29.99
+ 0002    DAB Radio          ( 1) £  29.99
+--------------------------------------------
+ Total                               £ 119.96
+

@@ -9,7 +9,7 @@ import java.util.ArrayList;
  * The Order class represents a customer order, including metadata and a list of ordered products.
  *
  * Responsibilities:
- * - sotres information about an order, including order ID, current order state, timestamps, and the list of products.
+ * - Stores information about an order, including order ID, current order state, timestamps, and the list of products.
  * - Provides getter methods for order attributes and allows updating the order state.
  * - Formats the full order details for writing to a file, including timestamps and item list.
  *
@@ -33,9 +33,9 @@ import java.util.ArrayList;
 public class Order {
     private int orderId;
     private OrderState state;
-    private String orderedDateTime="";
-    private String progressingDateTime="";
-    private String collectedDateTime="";
+    private String orderedDateTime = "";
+    private String progressingDateTime = "";
+    private String collectedDateTime = "";
     private ArrayList<Product> productList = new ArrayList<>(); //Trolley
 
     // Constructor used by OrderHub to create a new order for a customer.

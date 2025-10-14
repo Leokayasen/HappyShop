@@ -1,5 +1,7 @@
 package ci553.happyshop.client;
 
+import ci553.happyshop.Debug;
+
 import ci553.happyshop.client.customer.*;
 
 import ci553.happyshop.client.emergency.EmergencyExit;
@@ -36,6 +38,7 @@ import java.io.IOException;
 public class Main extends Application {
 
     public static void main(String[] args) {
+        Debug.trace("Launching...");
         launch(args); // Launches the JavaFX application and calls the @Override start()
     }
 
@@ -60,9 +63,9 @@ public class Main extends Application {
         startEmergencyExit();
     }
 
-    /** The customer GUI -search prodduct, add to trolley, cancel/submit trolley, view receipt
+    /** The customer GUI -search product, add to trolley, cancel/submit trolley, view receipt
      *
-     * Creates the Model, View, and Controller objects, links them together so they can communicate with each other.
+     * Creates the Model, View, and Controller objects, links them together, so they can communicate with each other.
      * Also creates the DatabaseRW instance via the DatabaseRWFactory and injects it into the CustomerModel.
      * Starts the customer interface.
      *
@@ -70,6 +73,7 @@ public class Main extends Application {
      * and is triggered by the Customer Model when needed.
      */
     private void startCustomerClient(){
+        Debug.trace("CustomerClient Running...");
         CustomerView cusView = new CustomerView();
         CustomerController cusController = new CustomerController();
         CustomerModel cusModel = new CustomerModel();
@@ -89,7 +93,7 @@ public class Main extends Application {
     /** The picker GUI, - for staff to pack customer's order,
      *
      * Creates the Model, View, and Controller objects for the Picker client.
-     * Links them together so they can communicate with each other.
+     * Links them together, so they can communicate with each other.
      * Starts the Picker interface.
      *
      * Also registers the PickerModel with the OrderHub to receive order notifications.
@@ -119,7 +123,7 @@ public class Main extends Application {
         orderHub.initializeOrderMap();
     }
 
-    /** The Warehouse GUI- for warehouse staff to manage stock
+    /** The Warehouse GUI - for warehouse staff to manage stock
      * Initializes the Warehouse client's Model, View, and Controller,and links them together for communication.
      * It also creates the DatabaseRW instance via the DatabaseRWFactory and injects it into the Model.
      * Once the components are linked, the warehouse interface (view) is started.
@@ -152,7 +156,7 @@ public class Main extends Application {
         alertSimulator.warehouseView = view;
     }
 
-    //starts the EmergencyExit GUI, - used to close the entire application immediatelly
+    //starts the EmergencyExit GUI, - used to close the entire application immediately
     private void startEmergencyExit(){
         EmergencyExit.getEmergencyExit();
     }
